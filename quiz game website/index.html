@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Game with Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+  <h1>Interactive Quiz Game</h1>
+  <div id="topic-selection">
+    <h2>Select a Topic</h2>
+    <div class="topic-buttons">
+      <div class="topic-button">
+        <img src="https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg" alt="Java">
+        <button onclick="startQuiz('java')">Java</button>
+      </div>
+      <div class="topic-button">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" alt="C">
+        <button onclick="startQuiz('c')">C</button>
+      </div>
+      <div class="topic-button">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python">
+        <button onclick="startQuiz('python')">Python</button>
+      </div>
+      <div class="topic-button">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JavaScript">
+        <button onclick="startQuiz('javascript')">JavaScript</button>
+      </div>
+      <div class="topic-button">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="C++">
+        <button onclick="startQuiz('cpp')">C++</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="quiz-section" style="display:none;">
+    <h2 id="topic-title"></h2>
+    <div id="timer">Time left: 10s</div>
+    <div id="question"></div>
+    <div class="options" id="options-container"></div>
+    <button id="next-button" onclick="nextQuestion()">Next Question</button>
+    <button id="restart-button" onclick="restartQuiz()">Restart Quiz</button>
+    <div id="result"></div>
+  </div>
+</div>
+<script src="javascript.js"></script>
+</body>
+</html>
